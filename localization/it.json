@@ -14,7 +14,7 @@
   "使用条款与隐私说明": "Condizioni e privacy",
   "同济": "Tongji",
   "同济 AI 大模型交流群": "Gruppi IA e LLM di Tongji",
-  "同济 AI 大模型交流群官网。查找主群、二群、学术讨论三群、同济内部四群和商业推广五群的 QQ 群号。": "Toongji AI Grande Rete di Scambio di Modello di Ufficiali. Il gruppo principale, due gruppi, tre gruppi di discussioni accademiche, quattro gruppi all'interno di Tongji e cinque gruppi di outreach commerciale numeri di gruppo QQ.",
+  "同济 AI 大模型交流群官网。查找主群、二群、学术讨论三群、同济内部四群和商业推广五群的 QQ 群号。": "Numeri dei gruppi QQ della comunità IA di Tongji per ricerca, vita universitaria e annunci.",
   "同济内部交流": "Tongji Comunicazione interna",
   "同济校内成员在这里交流课程、项目和大模型应用。": "I membri dei corsi di scambio della scuola Tongji, progetti e applicazioni di grande modello qui.",
   "含机器翻译": "Traduzione automatica parziale",
@@ -24,9 +24,9 @@
   "四群": "Gruppo 4",
   "在这里，和同好分享工具、经验与新想法。": "Condividi strumenti, esperienze e idee.",
   "复制": "Copia",
-  "复制主群群号": "Copia il numero principale del gruppo",
-  "复制二群群号": "Copiare il numero di due gruppi",
-  "复制四群群号": "Copia quattro numeri di gruppo",
+  "复制主群群号": "Copia il numero del gruppo principale",
+  "复制二群群号": "Copia il numero del gruppo 2",
+  "复制四群群号": "Copia il numero del gruppo 4",
   "复制群号，在 QQ 的「找群」里搜索。": "Copia il numero di gruppo, cerca nel QQ \"Find the Group\".",
   "大模型交流群": "Gruppi LLM",
   "学术讨论": "Discussioni accademiche",
@@ -43,7 +43,9 @@
   "语言": "Lingua",
   "读论文、聊研究方法，也欢迎带上自己的实验结果一起讨论。": "Leggi i documenti, parla di metodi di ricerca e accolga la discussione con i propri risultati.",
   "跳到群聊目录": "Vai a Gruppo Chat Directory",
-  "返回本站": "Torna al sito"
+  "返回本站": "Torna al sito",
+  "复制三群群号": "Copia il numero del gruppo 3",
+  "复制五群群号": "Copia il numero del gruppo 5"
  },
  "dynamic": {
   "复制": "Copia",
